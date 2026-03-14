@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "name": "John Philip",
+      "email": "john@gmail.com",
+      "password": "john",
+      "role": "student",
+      "id": 1
+    },
+    {
+      "name": "Balamurugan",
+      "email": "bala@gmail.com",
+      "password": "bala",
+      "role": "student",
+      "id": 2
+    },
+    {
+      "name": "Dony Franklin",
+      "email": "dony@gmail.com",
+      "password": "dony",
+      "role": "admin",
+      "id": 3
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "HTML Basics",
+      "duration": "4 Weeks"
+    },
+    {
+      "id": 2,
+      "title": "Javascript",
+      "duration": "3 Weeks"
+    },
+    {
+      "id": 3,
+      "title": "Master in CSS",
+      "duration": "7 Weeks"
+    },
+    {
+      "title": "Java Advanced",
+      "duration": "5 Weeks",
+      "id": 4
+    }
+  ],
+  "enrollments": [
+    {
+      "userid": 1,
+      "courseid": 4,
+      "id": 2
+    },
+    {
+      "userid": 1,
+      "courseid": 1,
+      "id": 3
+    },
+    {
+      "userid": 2,
+      "courseid": 1,
+      "id": 4
+    },
+    {
+      "userid": 2,
+      "courseid": 2,
+      "id": 5
+    },
+    {
+      "userid": 1,
+      "courseid": 2,
+      "id": 7
+    }
+  ]
+}
